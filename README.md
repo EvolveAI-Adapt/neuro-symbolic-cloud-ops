@@ -12,8 +12,6 @@
 
 **`License: Apache 2.0`** · **`FinOps: FOCUS Standard`** · **`Verification: Lean 4 + TLA+`** · **`Policy: OPA + SHACL`** · **`Compliance: EU AI Act & DORA`**
 
-
-
 ---
 
 ## Executive Summary
@@ -31,6 +29,7 @@ Enterprises stall on autonomous Cloud & FinOps automation not because models lac
 </p>
 
 ```
+---
 
 ### Core Building Blocks Breakdown
 
