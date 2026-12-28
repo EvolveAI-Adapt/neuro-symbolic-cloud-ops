@@ -29,7 +29,7 @@ Enterprises stall on autonomous Cloud & FinOps automation not because models lac
 </p>
 
 ```
----
+
 ```
 ### Core Building Blocks Breakdown
 
@@ -41,7 +41,7 @@ Enterprises stall on autonomous Cloud & FinOps automation not because models lac
 6. **FinOps Control Plane & Visualization (`control-plane/`):** Single pane of glass built with **FastAPI, React, and Cytoscape.js** featuring live dependency blast-radius graphs, tenant budget/policy sliders, an emergency **Swarm Kill-Switch**, **Arize Phoenix** traces, and a **HITL Approval Queue** with verification badges.
 7. **Cryptographic Provenance & Adversarial Evals (`evals/`):** Hash-chains every query, verdict, regulatory tag, and Lean 4 proof into Delta Lake (`audit_signer.py`) and benchmarks the system against a 25-case hostile red-team suite via **MLflow**.
 ```
----
+```
 
 ### Internal Swarm Roster (LangGraph Separation of Duties)
 
@@ -53,8 +53,8 @@ Enterprises stall on autonomous Cloud & FinOps automation not because models lac
 | **4. Formal Prover** | Translates diffs into formal specs & drives proof compilation | Lean 4 (`Pantograph`), `pyshacl`, `opa eval` | Frontier Reasoning LLM |
 | **5. Executive Briefer** | Packages diffs, proof hashes & unit economics for human sign-off | Cryptographic Audit Signer, Cytoscape formatter | Small / Local LLM |
 
----
-
+```
+```
 ## Regulatory Alignment: EU AI Act & DORA
 
 Engineered specifically for regulated European enterprises, financial entities, and critical ICT third-party service providers (outsourcing/MSPs):
@@ -66,7 +66,8 @@ Engineered specifically for regulated European enterprises, financial entities, 
 | **DORA (Art. 6, 9)** | ICT Risk & Change Governance | Pre-execution **OPA Rego** EU data-residency policies, **TLA+** token/deadlock bounds, and formal SLA invariants. |
 | **DORA (Art. 17, 28)** | Blast-Radius Mapping & Vendor Exit | **SPARQL** dependency graphs for critical ICT functions + **Model Router** supporting local open-weight LLMs (zero vendor lock-in). |
 
----
+```
+```
 
 ## Live FinOps & Governance Scorecard *(Updated Daily)*
 
@@ -77,11 +78,12 @@ Engineered specifically for regulated European enterprises, financial entities, 
 | **EU Residency & DORA Escalation Accuracy** | `100.0%` | *In Progress (Day 4)* | OPA Rego + SPARQL Ontology |
 | **Net Swarm ROI** (`Cloud $ Saved ÷ Token $ Spent`) | `> 10.0x` | *In Progress (Day 13)* | Databricks MLflow Telemetry |
 
----
+```
+```
 
 ## Repository Blueprint
 
-```text
+```
 neuro-symbolic-cloud-ops/
 ├── .github/
 │   └── workflows/
@@ -141,7 +143,7 @@ neuro-symbolic-cloud-ops/
 └── README.md                                 # Executive blueprint, live scorecard & 14-day roadmap
 ```
 
----
+```
 
 ## 14-Day Build-in-Public Roadmap
 
