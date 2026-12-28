@@ -140,7 +140,7 @@ neuro-symbolic-cloud-ops/
 ├── .gitignore                                # Excludes .env, local state, .lake/ build artifacts, credentials
 ├── LICENSE                                   # Apache License 2.0
 └── README.md                                 # Executive blueprint, live scorecard & 14-day roadmap
-
+```
 
 ---
 
