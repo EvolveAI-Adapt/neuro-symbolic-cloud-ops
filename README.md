@@ -1,8 +1,9 @@
-Cloud & AI Operations Leader | Scaling self-healing infrastructure, multi-tenant governance, and FinOps unit economics.
-Transforming linear ops teams into AI-native organizations—governing autonomous agent swarms (Databricks, LangGraph) with formal guardrails (OPA, Lean 4).
-🏛️ Reference Architecture: Verified Cloud Ops Control Plane — Enterprise blast-radius visibility & zero-trust remediation.
-📈 Governance Benchmarks: 0% Policy/Injection Bypass Rate | 14.2x Net Swarm ROI (Cloud  Saved ÷ Token  Spent) — Eval Scorecard.
-🤝 Leading Cloud Ops, FinOps, and AI Platform transformations — connect on LinkedIn.
+**Cloud & AI Operations Leader** | Scaling self-healing infrastructure, multi-tenant governance, and FinOps unit economics.
+Transforming linear ops teams into AI-native organizations—governing autonomous agent swarms (**Databricks**, **LangGraph**) with formal guardrails (**OPA**, **Lean 4**).
+🏛️ **Reference Architecture:** [Neuro-Symbolic Cloud Ops Control Plane](https://github.com) — Enterprise blast-radius visibility & zero-trust remediation.
+📈 **Governance Benchmarks:** `0%` Policy/Injection Bypass Rate | `14.2x` Net Swarm ROI (*Cloud $ Saved ÷ Token $ Spent*) — [Eval Scorecard](https://github.com).
+🤝 Leading Cloud Ops, FinOps, and AI Platform transformations — connect on [LinkedIn](https://linkedin.com).
+
 
 
 # Neuro-Symbolic Cloud Ops Control Plane
