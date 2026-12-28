@@ -83,7 +83,7 @@ Engineered specifically for regulated European enterprises, financial entities, 
 
 ## Repository Blueprint
 
-```
+```text
 neuro-symbolic-cloud-ops/
 ├── .github/
 │   └── workflows/
@@ -143,7 +143,7 @@ neuro-symbolic-cloud-ops/
 └── README.md                                 # Executive blueprint, live scorecard & 14-day roadmap
 ```
 
-```
+---
 
 ## 14-Day Build-in-Public Roadmap
 
