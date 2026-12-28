@@ -1,20 +1,21 @@
-**Cloud & AI Operations Leader** | Scaling self-healing infrastructure, multi-tenant governance, and FinOps unit economics.
-Transforming linear ops teams into AI-native organizations—governing autonomous agent swarms (**Databricks**, **LangGraph**) with formal guardrails (**OPA**, **Lean 4**).
-🏛️ **Reference Architecture:** [Neuro-Symbolic Cloud Ops Control Plane](https://github.com) — Enterprise blast-radius visibility & zero-trust remediation.
-📈 **Governance Benchmarks:** `0%` Policy/Injection Bypass Rate | `14.2x` Net Swarm ROI (*Cloud $ Saved ÷ Token $ Spent*) — [Eval Scorecard](https://github.com).
+**Cloud & AI Operations Leader** | Scaling self-healing infrastructure, multi-tenant governance, and FinOps unit economics. Transforming linear ops teams into AI-native organizations—governing autonomous agent swarms (**Databricks**, **LangGraph**) with formal guardrails (**OPA**, **Lean 4**).
+
+🏛️ **Reference Architecture:** [Neuro-Symbolic Cloud Ops Control Plane](https://github.com) — Enterprise blast-radius visibility & zero-trust remediation.  
+📈 **Governance Benchmarks:** `0%` Policy/Injection Bypass Rate | `14.2x` Net Swarm ROI (*Cloud $ Saved ÷ Token $ Spent*) — [Eval Scorecard](https://github.com).  
 🤝 Leading Cloud Ops, FinOps, and AI Platform transformations — connect on [LinkedIn](https://linkedin.com).
 
-
+---
 
 # Neuro-Symbolic Cloud & FinOps Control Plane
 
 > **Closing the Enterprise AI Deployment Gap:** Governing autonomous Cloud & FinOps agent swarms with a **Databricks Lakehouse**, Semantic Knowledge Graphs (**OWL/RDF/SPARQL**), Policy-as-Code (**OPA/SHACL**), Formal Verification (**TLA+/Lean 4**), and **EU AI Act / DORA** compliance guardrails.
 
-[![License: Apache 2.0](https://shields.io)](LICENSE)
-[![FinOps: FOCUS Standard](https://shields.io)](#)
-[![Verification: Lean 4 + TLA+](https://shields.io)](#)
-[![Policy: OPA + SHACL](https://shields.io)](#)
-[![Compliance: EU AI Act & DORA](https://shields.io)](#regulatory-alignment-eu-ai-act--dora)
+![License: Apache 2.0](https://shields.io)
+![FinOps: FOCUS Standard](https://shields.io)
+![Verification: Lean 4 + TLA+](https://shields.io)
+![Policy: OPA + SHACL](https://shields.io)
+![Compliance: EU AI Act & DORA](https://shields.io)
+
 
 ---
 
