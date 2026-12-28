@@ -30,7 +30,7 @@ Enterprises stall on autonomous Cloud & FinOps automation not because models lac
 
 ```
 ---
-
+```
 ### Core Building Blocks Breakdown
 
 1. **FinOps Data Lakehouse & Governance (`databricks/`):** Normalizes multi-cloud billing into the open-source **FinOps FOCUS** standard, enforces multi-tenant row-level security via **Unity Catalog**, and triggers remediation workflows only on statistically significant spend anomalies.
@@ -40,7 +40,7 @@ Enterprises stall on autonomous Cloud & FinOps automation not because models lac
 5. **4-Gate Verification Gauntlet (`security-and-policy/` & `verification/`):** Enforces non-LLM guarantees across four layers: **SHACL** (FinOps metadata shape), **OPA Rego** (runtime security, budget caps, & EU residency policy), **TLA+** (bounded retries & token-spend ceilings), and **Lean 4 + Pantograph** (mathematical cost-reduction & SLA invariants).
 6. **FinOps Control Plane & Visualization (`control-plane/`):** Single pane of glass built with **FastAPI, React, and Cytoscape.js** featuring live dependency blast-radius graphs, tenant budget/policy sliders, an emergency **Swarm Kill-Switch**, **Arize Phoenix** traces, and a **HITL Approval Queue** with verification badges.
 7. **Cryptographic Provenance & Adversarial Evals (`evals/`):** Hash-chains every query, verdict, regulatory tag, and Lean 4 proof into Delta Lake (`audit_signer.py`) and benchmarks the system against a 25-case hostile red-team suite via **MLflow**.
-
+```
 ---
 
 ### Internal Swarm Roster (LangGraph Separation of Duties)
