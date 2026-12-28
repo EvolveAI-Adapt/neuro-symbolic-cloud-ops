@@ -28,54 +28,10 @@ Enterprises stall on autonomous Cloud & FinOps automation not because models lac
 
 ## System Architecture (7 Building Blocks)
 
-```text
-[Raw Cloud Billing & Telemetry (AWS / Azure / GCP)]
-       │
-       ▼
-┌─────────────────────────────────────────────────────────────────────────┐
-│ 1. FINOPS DATA LAKEHOUSE & GOVERNANCE (Databricks + Unity Catalog)      │
-│    FOCUS FinOps Normalization ─▶ Tenant Row-Level Isolation ─▶ Anomaly  │
-└────────────────────────────────────┬────────────────────────────────────┘
-                                     │ (Webhook Trigger)
-                                     ▼
-┌─────────────────────────────────────────────────────────────────────────┐
-│ 2. OUTER EVENT BUS & ZERO-TRUST FIREWALL (n8n)                          │
-│    Prompt-Injection Sanitizer ─▶ Payload Enrichment ─▶ Invokes Swarm    │
-└────────────────────────────────────┬────────────────────────────────────┘
-                                     │ (POST /runs/invoke)
-                                     ▼
-┌─────────────────────────────────────────────────────────────────────────┐
-│ 3. INNER COGNITIVE SWARM (LangGraph + Token-FinOps Model Router)        │
-│                                                                         │
-│   ┌───────────────────────┐       (SPARQL Queries)                      │
-│   │ 1. Triage & Context   │◄──────────────────────► [OWL / RDF Graph]   │
-│   │    (Small/Local LLM)  │   (4. Semantic Memory)  (Blast Radius Map)  │
-│   └───────────┬───────────┘                                             │
-│               ▼                                                         │
-│   ┌───────────────────────┐       ┌────────────────────────┐            │
-│   │ 2. FinOps Architect   │◄─────►│ 3. Adversarial Red-Team│            │
-│   │    (Mid-Tier Coding)  │(Crit.)│    (Small/Local LLM)   │            │
-│   └───────────┬───────────┘       └────────────────────────┘            │
-│               │ (Peer-Approved Diff)                                    │
-│               ▼                                                         │
-│   ┌───────────────────────┐                                             │
-│   │ 4. Formal Prover      │◄───┐ (Compiler / Policy Counterexample)     │
-│   │    (Frontier Model)   │    │  Bounded by TLA+ Token-Cap Invariant   │
-│   └───────────┬───────────┘    │                                        │
-└───────────────┼────────────────┼────────────────────────────────────────┘
-                │                │
-                ▼                │ (FAIL: Self-Repair Loop)
-┌────────────────────────────────┴────────────────────────────────────────┐
-│ 5. NEURO-SYMBOLIC VERIFICATION GAUNTLET (Deterministic Gates)           │
-│    [SHACL Shape] ─▶ [OPA Rego / EU-DORA] ─▶ [TLA+ Bounds] ─▶ [Lean 4]   │
-└────────────────────────────────────┬────────────────────────────────────┘
-                                     │ (PASS: Cryptographically Signed)
-                                     ▼
-┌─────────────────────────────────────────────────────────────────────────┐
-│ 6. FINOPS CONTROL PLANE & VISUALIZATION (Agent 5 + React/FastAPI + n8n) │
-│    [5. Executive Briefer] ─▶ Cytoscape Blast-Radius UI ─▶ Slack HITL    │
-│    Kill-Switch & Budget Toggles ─▶ 7. Audit Ledger & Databricks BI ROI  │
-└─────────────────────────────────────────────────────────────────────────┘
+<p align="center">
+  <img src="ai-finops-cognitive-agent-architecture.svg" alt="AI FinOps Cognitive Agent Architecture" width="900" />
+</p>
+
 ```
 
 ### Core Building Blocks Breakdown
