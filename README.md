@@ -1,4 +1,4 @@
----
+
 
 # Neuro-Symbolic Cloud & FinOps Control Plane
 
@@ -6,5 +6,5 @@
 
 **`License: Apache 2.0`** · **`FinOps: FOCUS Standard`** · **`Verification: Lean 4 + TLA+`** · **`Policy: OPA + SHACL`** · **`Compliance: EU AI Act & DORA`**
 
----
+
 
